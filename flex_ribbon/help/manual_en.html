@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QGIS FlexRibbon - user manual</title>
+<style>
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.7;max-width:46em;margin:0 auto;padding:1.5em;color:#1d2a22;background:#fff}
+h1{font-size:1.6em;border-bottom:4px solid #589632;padding-bottom:.3em}
+h2{font-size:1.2em;margin-top:2em;border-left:6px solid #589632;padding-left:.5em}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #b8c4bb;padding:.3em .7em;text-align:left;vertical-align:top}
+.sizes{display:flex;gap:2em;align-items:flex-start;flex-wrap:wrap}
+.col{display:flex;flex-direction:column;height:144px}
+.col span{border:1px solid #589632;box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:7em;font-size:.85em}
+@media (prefers-color-scheme:dark){body{color:#e4ebe6;background:#1b211d}th,td{border-color:#4a564e}}
+</style></head><body>
+<h1>QGIS FlexRibbon - user manual</h1>
+<p>QGIS FlexRibbon 0.1.2</p>
+<h2>Opening the settings</h2>
+<p>Use the gear button at the right end of the ribbon, "Ribbon settings…" in the "≡" menu, or Plugins → FlexRibbon → Ribbon settings…. The right end shows, from the left: Ribbon settings, Show/hide menu bar, Show/hide ribbon, and "≡".</p>
+<h2>Buttons at the top right</h2>
+<table><tr><th>Button</th><th>What it does</th></tr>
+<tr><td>Help</td><td>Opens this manual (the version in the language shown now).</td></tr>
+<tr><td>日本語 / English</td><td>Switches the language (the button shows the name of the other language). The dialog, the ribbon and the menus change, and the dialog is opened again (if there are changes that are not applied, you are asked first). The language you choose is remembered.</td></tr></table>
+<p>You can keep working in QGIS while the settings window is open. If you switch projects, the window closes automatically (changes not yet applied are discarded). In English mode the English Standard / Simple templates are used.</p>
+<h2>Buttons at the bottom</h2>
+<table><tr><th>Button</th><th>What it does</th></tr>
+<tr><td>OK / Apply</td><td>Saves and applies to the ribbon (OK also closes the dialog).</td></tr>
+<tr><td>Cancel</td><td>Discards changes that are not applied and closes the dialog.</td></tr>
+<tr><td>Redo</td><td>Applies again a change that "Undo" took back. The number in brackets is how many times you can redo. After you apply a new change, you cannot redo any more.</td></tr>
+<tr><td>Undo</td><td>Takes back applied changes, up to two times. The number in brackets is how many times you can undo. The history is kept for each template.</td></tr>
+</table>
+<h2>Standard and Simple</h2>
+<p>The plugin contains two settings.</p>
+<ul><li><b>Standard</b>: the shared template. Tab, group and button names and descriptions of "Simple" are the same as "Standard" for the same functions. Every button has a name and a description in both. The first time you use the plugin, "My settings" is made from it and becomes the template in use. "Standard" and "Simple" themselves are not in the list and cannot be edited. Use "Add Standard" / "Add Simple" on the "Templates" tab to add your own copy (named "Standard" / "Simple").</li>
+<li><b>Simple</b>: a reduced setting. It has only three tabs (Project, Shape editing, Plugins), and the quick access has Open, Save, Select and Identify.</li></ul>
+<p>Both include all the standard QGIS buttons. Those not part of the template are hidden; check "Visible" on the "Ribbon" tab to use them.</p>
+<p>Operations on templates (switching, deleting, importing a ZIP and so on) take effect as soon as you press the button.</p>
+<h2>Editing on the ribbon</h2>
+<p>You can edit by right-clicking the ribbon, without opening the settings (not while the settings window is open).</p>
+<ul><li><b>Tab</b>: add a tab or group, rename, hide, background color, tile image.</li>
+<li><b>Group</b>: add buttons (a dialog like Office's "Customize Quick Access Toolbar", where you can browse the hierarchy), add a group, rename, show/hide the group name, hide, background color, tile image.</li>
+<li><b>Button</b>: add buttons, show/hide the icon, show/hide the label, size (large, medium, small), hide. You cannot hide both the icon and the label.</li></ul>
+<p>Drag and drop: what you grab follows the pointer and the other buttons and groups slide aside to make room. Move buttons to another place or group, groups to another place or tab (drop them on the tab), and reorder tabs. Drag a button that opens a menu with the Alt key held.</p>
+<p>Quick access buttons can also be reordered by drag and drop, and the right-click menu adds buttons, shows/hides icons, changes the size (of the whole bar) and hides buttons.</p>
+<p>Hidden items can be shown again on the "Ribbon" tab of the settings. Background colors and tile images can also be set there (a tile image is repeated over the background).</p>
+<p>Check "Do not allow changing colors and tile images" on the "Other settings" tab to block changes from the right-click menu and the settings window. "Reset all…" clears the colors and tile images of all tabs and groups at once.</p>
+<p>On the "Other settings" tab you can choose whether tabs, groups and buttons may be moved (all allowed by default).</p>
+<h2>"Ribbon" tab</h2>
+<p>In the list, tabs are blue, groups are green and buttons are orange. The add buttons have the same colors. When the dialog opens, the tab open in the ribbon is selected and its groups and buttons are all expanded.</p>
+<ul><li><b>Add</b>: "Add tab". Select a tab and press "Add group". Select a group and press "Add buttons…"; a window with two lists opens.<br>The left side, "Choose commands", lets you choose the kind of function (all QGIS functions / menus / toolbars and others / plugins / Processing: all, QGIS standard, GDAL, external tools, models and scripts, plugin-provided; with counts). The functions are arranged in a tree (folders), so you can find them by going through it. The search box keeps only the matching functions and their folders (the search text is remembered; the ▼ shows the last 10).<br>Double-click a function, or press "Add &gt;&gt;", to move it to "Buttons of this group" on the right. If you choose a folder and press "Add &gt;&gt;", everything in it is added (you are asked first if there are more than 30). On the right, "▲" / "▼" change the order and "&lt;&lt; Remove" takes entries out (the gray buttons that are already there cannot be changed here). "OK" adds them to the group.</li>
+<li><b>Duplicate</b>: makes a copy of the selected tab, group or button right after it. Tabs and groups are copied with their contents (" (copy)" is added to the name).</li>
+<li><b>Selecting several buttons</b>: hold Ctrl (or Shift) and click buttons to select several. In the panel on the right you can change "Visible", "Size", "Show the icon" and "Show the label" for all of them at once, and duplicate, delete, move with ↑↓ and drag them together. Change label text, tooltip and icon image one button at a time.</li>
+<li><b>Delete</b>: really deletes after a confirmation. Groups and buttons inside are deleted too. To get them back, use "Undo" (up to two times) or make a fresh one with "Add Standard".</li>
+<li><b>Show / hide</b>: click the eye mark at the right. An eye means shown; an eye with a cross means hidden.</li>
+<li><b>Hide only the group name</b>: clear "Show the group name".</li>
+<li><b>Reorder</b>: drag and drop, or "↑" "↓". You can also move items to another tab or group.</li>
+<li><b>Items on the right</b>: you can change the name (label text), size, whether the icon and the label are shown, the tooltip and the icon image. Either the icon or the label is always shown. An empty field means the standard display.</li></ul>
+<h2>"Quick access" tab</h2>
+<p>For the buttons at the left of the tabs you can add, duplicate, delete, reorder, show/hide, switch the icon on/off, and change the tooltip and icon (if the icon is hidden, the name is shown). The four buttons at the right end are fixed; only their tooltip and icon can be changed.</p>
+<h2>"Other settings" tab</h2>
+<ul><li>Icon size of the quick access buttons, including the right end (large, medium, small)</li><li>Whether the ribbon is shown when QGIS starts (even if not, you can show it and open the settings from the Plugins menu)</li><li>Whether tooltips are shown</li><li>Font, size, bold and color of the tab names, group names and button text</li></ul>
+<p>Under "Button tooltips" in "Other settings" you choose how the explanation under the mouse is shown.<ul><li>Do not show</li><li>Show QGIS's own explanation</li><li>Show the explanation I set (nothing for buttons without one)</li><li>Show the explanation I set (QGIS's own for buttons without one)</li></ul>The "explanation I set" is the "Tooltip" you enter for each button on the "Ribbon" tab. Standard and Simple contain plain-language explanations and use the last choice (buttons without an explanation show QGIS's own).</p>
+<h2>"Templates" tab</h2>
+<p>You can keep several sets of settings as templates and switch between them. The "Templates" tab has four parts.</p>
+<ul><li><b>Template in use</b>: the name and storage location of the template you use. "Change location…" lets you save on this PC or in this project (recorded for each project). "Open folder" opens the storage folder.</li>
+<li><b>Template list</b>: "Use this template" (double-click also works), "Duplicate", "Rename" and "Delete". "Add Standard" / "Add Simple" add the bundled content as a new template. You choose Japanese or English when adding (button names, group names and descriptions come in the language you choose).</li>
+<li><b>Export a template</b>: choose the "Template to export" (the one in use at first) and save it with "Save as ZIP file…" (icon images are included).</li><li><b>Import a template</b>: drop a ZIP file on the field (or choose it with "…") and press "Import…". Then choose whether to apply the ZIP to the template in use (you can pick: ribbon layout / quick access / settings) or to add it as a new template. An applied import can be undone with "Undo".</li></ul>
+<table><tr><th>Storage</th><th>Place</th></tr>
+<tr><td>This PC</td><td><code>flex_ribbon_data</code> in the QGIS profile. It stays when the plugin is updated.</td></tr>
+<tr><td>Project</td><td><code>ribbon_templates</code> next to the QGZ. Which template is used, and whether this place is used, is recorded in <code>selected.json</code>.</td></tr></table>
+<p>The storage is decided for each project. When a project is opened, its <code>ribbon_templates/selected.json</code> is read: if it says "project", that template is used; otherwise (there is no <code>ribbon_templates</code>, or "This PC" was chosen) the template of this PC is used.</p>
+<p>If you set the storage to "Project" and the project has no template yet, the template in use is copied. A project without templates that you open afterwards uses the settings of this PC. A project that is not saved cannot be chosen.</p>
+<h2>Sizes</h2>
+<p>The height ratio is Large : Medium : Small = 6 : 3 : 2.</p>
+<div class="sizes">
+<div class="col"><span style="height:144px">Large (label below)</span></div>
+<div class="col"><span style="height:72px">Medium label</span><span style="height:72px">Medium label</span></div>
+<div class="col"><span style="height:48px">Small label</span><span style="height:48px">Small label</span><span style="height:48px">Small label</span></div>
+</div>
+<p>Buttons of the same size are stacked vertically (up to 2 medium or 3 small ones). When the size changes, the next column starts.</p>
+
+<h2>Items that are not found</h2>
+<p>Depending on the QGIS version, the PC and the plugins installed, a configured item may not exist. The settings are not lost, so everything is shown again when you return to the original environment. Items in red can be removed with the Delete button.</p>
+<table><tr><th>What is missing</th><th>Ribbon</th><th>Settings dialog</th></tr>
+<tr><td>A QGIS function (button)</td><td>Only that button is not shown; the others move up</td><td>Red "(unavailable)"</td></tr>
+<tr><td>Everything in a standard group is missing</td><td>An empty group with only its name stays</td><td>Red "(empty)"</td></tr>
+<tr><td>The menu is missing, so a standard tab cannot be built</td><td>An empty tab with only its name stays</td><td>Red "(empty)"</td></tr>
+<tr><td>A Processing function (plugin not installed)</td><td>The button is shown. Pressing it shows "Please check that the plugin providing it is enabled"</td><td>Red "(not installed)"</td></tr>
+<tr><td>Everything in a group you made is missing</td><td>An empty group with only its name stays</td><td>Red "(empty)"</td></tr></table>
+
+<h2>When another QGIS changed the settings</h2>
+<p>When you save, if the settings file was changed by another QGIS or program after it was read, you are asked. You can overwrite it or cancel saving.</p>
+<h2>When you use "Save As"</h2>
+<p>If you save a project that uses its own ribbon settings in another place, you are asked whether to copy the settings as well. If you do not copy them, that project uses the settings of this PC.</p>
+
+<h2>Troubleshooting</h2>
+<table><tr><th>Situation</th><th>What to do</th></tr>
+<tr><td>A red note is shown</td><td>See "Items that are not found" above.</td></tr>
+<tr><td>The display looks wrong</td><td>Make a new template with "Add Standard" on the "Templates" tab and use it.</td></tr>
+<tr><td>The settings dialog does not open</td><td>Quit QGIS and rename the <code>flex_ribbon_data</code> folder.</td></tr></table>
+</body></html>

@@ -1,0 +1,1135 @@
+{
+ "version": 2,
+ "tabs": {
+  "project": {
+   "order": [
+    "project/g:開く",
+    "project/g:保存",
+    "project/g:プロジェクト設定",
+    "project/g:レイアウト",
+    "project/g:インポート/エクスポート"
+   ]
+  },
+  "home": {
+   "order": [
+    "home/g:パン",
+    "home/g:ズーム",
+    "home/g:地物情報",
+    "home/g:選択",
+    "home/g:属性",
+    "user:69ddcfaba5c4",
+    "user:0abe1686d7f6"
+   ]
+  },
+  "raster": {
+   "title": "Layer",
+   "order": [
+    "vector/g:レイヤ",
+    "raster/tb:mRasterToolBar",
+    "vector/g:プロセシング"
+   ]
+  },
+  "user:383b929391c1": {
+   "title": "Shape editing",
+   "hidden": false,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "order": [
+    "user:e4b6da1c6c90",
+    "vector/g:選択",
+    "user:7532e34d9a00",
+    "vector/tb:mAdvancedDigitizeToolBar",
+    "vector/tb:mShapeDigitizeToolBar"
+   ]
+  },
+  "mesh": {
+   "hidden": true
+  }
+ },
+ "groups": {
+  "project/g:開く": {
+   "title": "Open project",
+   "order": [
+    "project/g:新規|mActionNewProject",
+    "project/g:開く|mActionOpenProject"
+   ]
+  },
+  "project/g:保存": {
+   "order": [
+    "project/g:保存|mActionSaveProject",
+    "project/g:保存|mActionSaveProjectAs",
+    "project/g:保存|mActionRevertProject",
+    "user:df0f4eecb055"
+   ]
+  },
+  "project/g:プロジェクト設定": {
+   "order": [
+    "project/g:プロジェクト設定|mActionProjectProperties",
+    "project/g:プロジェクト設定|mActionStyleManager",
+    "project/g:プロジェクト設定|mProjectMenu>Models",
+    "user:ecaa9c184677"
+   ]
+  },
+  "project/g:レイアウト": {
+   "order": [
+    "project/g:レイアウト|mActionShowLayoutManager",
+    "project/g:レイアウト|mActionNewPrintLayout",
+    "project/g:レイアウト|mActionNewReport"
+   ]
+  },
+  "project/g:インポート/エクスポート": {
+   "title": "Export"
+  },
+  "home/g:地物情報": {
+   "order": [
+    "home/g:地物情報|mActionIdentify",
+    "home/g:属性|mActionOpenTable",
+    "home/g:地物情報|mActionMapTips",
+    "home/g:地物情報|mActionFeatureAction",
+    "home/g:地物情報|mViewMenu>Measure"
+   ]
+  },
+  "home/g:選択": {
+   "order": [
+    "home/g:選択|mActionSelectFeatures",
+    "home/g:選択|mActionSelectByForm",
+    "home/g:選択|mActionDeselectActiveLayer",
+    "home/g:選択|mActionSelectByExpression",
+    "home/g:選択|mActionInvertSelection"
+   ]
+  },
+  "home/g:属性": {
+   "hidden": true,
+   "order": [
+    "home/g:属性|mActionOpenFieldCalc",
+    "home/g:属性|mActionStatisticalSummary",
+    "home/g:属性|mMenuFilterTable"
+   ]
+  },
+  "user:69ddcfaba5c4": {
+   "title": "View",
+   "hidden": true,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "home",
+   "order": [
+    "view/g:マップビュー|mActionNewMapCanvas",
+    "view/g:マップビュー|mViewMenu>3D Map Views",
+    "view/g:マップビュー|mActionDraw",
+    "view/g:マップビュー|mViewMenu>Preview Mode"
+   ]
+  },
+  "user:0abe1686d7f6": {
+   "title": "Controls",
+   "hidden": true,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "home",
+   "order": [
+    "view/g:表示|mActionTemporalController",
+    "view/g:表示|mActionElevationController"
+   ]
+  },
+  "vector/g:レイヤ": {
+   "title": "Vector layer",
+   "tab": "raster",
+   "order": [
+    "vector/g:レイヤ|mNewLayerMenu",
+    "user:e2203ec1dc79",
+    "user:f7bc2141747e",
+    "vector/g:レイヤ|EnableSnappingAction",
+    "user:dd6879bdb013",
+    "user:7828f3a93afe",
+    "home/more|mActionElevationProfile"
+   ]
+  },
+  "raster/tb:mRasterToolBar": {
+   "title": "Raster layer",
+   "order": [
+    "raster/g:ジオリファレンサ|mActionShowGeoreferencer",
+    "raster/g:ラスタ計算機|mActionShowRasterCalculator",
+    "raster/tb:mRasterToolBar|mActionLocalCumulativeCutStretch",
+    "raster/tb:mRasterToolBar|mActionFullCumulativeCutStretch",
+    "raster/tb:mRasterToolBar|mActionLocalHistogramStretch",
+    "raster/tb:mRasterToolBar|mActionFullHistogramStretch",
+    "raster/tb:mRasterToolBar|mActionIncreaseBrightness",
+    "raster/tb:mRasterToolBar|mActionDecreaseBrightness",
+    "raster/tb:mRasterToolBar|mActionIncreaseContrast",
+    "raster/tb:mRasterToolBar|mActionDecreaseContrast",
+    "raster/tb:mRasterToolBar|mActionIncreaseGamma",
+    "raster/tb:mRasterToolBar|mActionDecreaseGamma",
+    "raster/menu:mRasterMenu|text:解析",
+    "raster/menu:mRasterMenu|text:投影法",
+    "raster/menu:mRasterMenu|text:その他",
+    "raster/menu:mRasterMenu|text:抽出",
+    "raster/menu:mRasterMenu|text:変換",
+    "raster/menu:mRasterMenu|mProcessingUserMenu_native:alignrasters"
+   ]
+  },
+  "vector/g:プロセシング": {
+   "title": "Analysis",
+   "tab": "raster",
+   "order": [
+    "vector/g:プロセシング|toolboxAction",
+    "user:1707dc777ada",
+    "user:0a04c51ba4d9",
+    "user:9556c6644d68",
+    "user:3feafd0dbae6",
+    "user:855fc9101fc9",
+    "user:db3ac9c32300",
+    "user:22e032283f22"
+   ]
+  },
+  "user:e4b6da1c6c90": {
+   "title": "Basic editing tools",
+   "hidden": false,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "user:383b929391c1",
+   "order": [
+    "user:1596680d44d6",
+    "user:cca5518d81b8",
+    "vector/tb:mDigitizeToolBar|mActionAddFeature",
+    "vector/tb:mDigitizeToolBar|mActionVertexToolActiveLayer",
+    "vector/tb:mDigitizeToolBar|mActionCopyFeatures",
+    "vector/tb:mDigitizeToolBar|mActionPasteFeatures",
+    "vector/tb:mDigitizeToolBar|mActionCutFeatures",
+    "vector/tb:mDigitizeToolBar|mActionDeleteSelected",
+    "vector/tb:mDigitizeToolBar|mActionUndo",
+    "vector/tb:mDigitizeToolBar|mActionRedo",
+    "vector/tb:mDigitizeToolBar|mActionAllEdits",
+    "vector/tb:mDigitizeToolBar|mActionDigitizeWithSegment",
+    "vector/tb:mDigitizeToolBar|mActionMultiEditAttributes"
+   ]
+  },
+  "vector/g:選択": {
+   "title": "Select features",
+   "tab": "user:383b929391c1"
+  },
+  "user:7532e34d9a00": {
+   "title": "Snapping",
+   "hidden": false,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "user:383b929391c1",
+   "order": [
+    "user:368a680b8560",
+    "project/g:プロジェクト設定|mActionSnappingOptions",
+    "user:d2ff143fc8fb",
+    "user:d9092b841be2",
+    "user:6faa24a49cfc",
+    "user:85da5829bb84"
+   ]
+  },
+  "vector/tb:mAdvancedDigitizeToolBar": {
+   "title": "Advanced editing tools",
+   "tab": "user:383b929391c1",
+   "order": [
+    "vector/tb:mAdvancedDigitizeToolBar|mActionMoveFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionRotateFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionScaleFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionSimplifyFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionAddRing",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionAddPart",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionFillRing",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionDeleteRing",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionDeletePart",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionReshapeFeatures",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionOffsetCurve",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionReverseLine",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionTrimExtendFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionSplitFeatures",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionSplitParts",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionMergeFeatures",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionMergeFeatureAttributes",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionRotatePointSymbols"
+   ]
+  },
+  "vector/tb:mShapeDigitizeToolBar": {
+   "title": "Advanced drawing tools",
+   "tab": "user:383b929391c1",
+   "order": [
+    "vector/tb:mAdvancedDigitizeToolBar|mEnableAction",
+    "vector/tb:mShapeDigitizeToolBar|widget:Circular string by radius",
+    "vector/tb:mShapeDigitizeToolBar|widget:２点から円",
+    "vector/tb:mShapeDigitizeToolBar|widget:中心と２点から楕円",
+    "vector/tb:mShapeDigitizeToolBar|widget:中心と点から長方形",
+    "vector/tb:mShapeDigitizeToolBar|widget:２点から正多角形"
+   ]
+  },
+  "mesh/g:メッシュ計算機": {
+   "hidden": true
+  },
+  "mesh/tb:mMeshToolBar": {
+   "hidden": true
+  },
+  "mesh/menu:mMeshMenu": {
+   "hidden": true
+  }
+ },
+ "items": {
+  "project/g:インポート/エクスポート|mActionDxfExport": {
+   "tooltip": "Exports layers in DXF (CAD) format.",
+   "label": "Export Project to DXF"
+  },
+  "project/g:インポート/エクスポート|mActionDwgImport": {
+   "tooltip": "Imports a DWG (CAD) file into a GeoPackage.",
+   "label": "Import Layers from DWG/DXF"
+  },
+  "home/g:地物情報|ActionFeatureAction": {
+   "tooltip": "Runs the action set for the clicked feature (opening a URL, ...).",
+   "label": "Run Feature Action"
+  },
+  "gps/tb:mGpsToolBar|widget:GPSデジタイズ用レイヤを設定": {
+   "hidden": true,
+   "tooltip": "Chooses the layer that the features made with GPS are saved to.",
+   "label": "Set Layer for GPS Digitizing"
+  },
+  "gps/tb:mGpsToolBar|text:トラックから地物を作成": {
+   "hidden": true,
+   "tooltip": "Creates a line feature from the GPS track.",
+   "label": "Create Feature from Track"
+  },
+  "project/g:新規|mActionNewProject": {
+   "label": "New project",
+   "size": "M",
+   "tooltip": "Starts a new, empty project (the working file of a map).",
+   "group": "project/g:開く"
+  },
+  "project/g:開く|mActionOpenProject": {
+   "label": "Saved projects",
+   "size": "M",
+   "tooltip": "Opens a project you saved before."
+  },
+  "project/g:保存|mActionSaveProject": {
+   "tooltip": "Saves your current work into the project file.",
+   "label": "Save"
+  },
+  "project/g:保存|mActionSaveProjectAs": {
+   "tooltip": "Saves the project under another name or in another folder.",
+   "label": "Save As"
+  },
+  "project/g:保存|mActionRevertProject": {
+   "tooltip": "Goes back to the last saved state. Unsaved changes are lost.",
+   "label": "Revert"
+  },
+  "user:df0f4eecb055": {
+   "label": "Redo",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Redoes the action you undid.",
+   "hidden": false,
+   "custom": true,
+   "group": "project/g:保存",
+   "ref": "mActionRedo",
+   "default_label": "Redo"
+  },
+  "project/g:プロジェクト設定|mActionProjectProperties": {
+   "size": "S",
+   "tooltip": "Opens the settings of the whole project (coordinate system, background color, units, ...).",
+   "label": "Properties"
+  },
+  "project/g:プロジェクト設定|mActionStyleManager": {
+   "tooltip": "Manages saved looks (styles) of colors and symbols.",
+   "label": "Style Manager"
+  },
+  "project/g:プロジェクト設定|mProjectMenu>Models": {
+   "hidden": true,
+   "tooltip": "The models (processing workflows) saved in the project.",
+   "label": "Models"
+  },
+  "user:ecaa9c184677": {
+   "label": "Model designer...",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Chain analysis steps to build your own tool (a model).",
+   "hidden": false,
+   "custom": true,
+   "group": "project/g:プロジェクト設定",
+   "ref": "modelerAction",
+   "default_label": "Model designer..."
+  },
+  "project/g:レイアウト|mActionShowLayoutManager": {
+   "label": "Layout manager",
+   "size": "L",
+   "tooltip": "Lists your print layouts, where you can create or edit them."
+  },
+  "project/g:レイアウト|mActionNewPrintLayout": {
+   "tooltip": "Creates a new map layout for printing or PDF.",
+   "label": "New Print Layout"
+  },
+  "project/g:レイアウト|mActionNewReport": {
+   "tooltip": "Creates a new multi-page report.",
+   "hidden": true,
+   "label": "New Report"
+  },
+  "project/g:インポート/エクスポート|mActionSaveMapAsImage": {
+   "label": "Image",
+   "size": "M",
+   "tooltip": "Saves the current map view as an image file (PNG, ...)."
+  },
+  "project/g:インポート/エクスポート|mActionSaveMapAsPdf": {
+   "label": "PDF",
+   "size": "M",
+   "tooltip": "Saves the current map view as a PDF."
+  },
+  "project/g:インポート/エクスポート|text:DWG/DXF": {
+   "hidden": true,
+   "tooltip": "A menu for importing and exporting CAD files (DWG and DXF).",
+   "label": "DWG/DXF"
+  },
+  "home/g:パン|mActionPan": {
+   "label": "Pan",
+   "tooltip": "Drag to move the map around."
+  },
+  "home/g:パン|mActionPanToSelected": {
+   "label": "Move to selection",
+   "tooltip": "Moves the view so the selected features are in the center.",
+   "hidden": true
+  },
+  "home/g:パン|mActionNewBookmark": {
+   "size": "M",
+   "tooltip": "Saves the current view as a bookmark.",
+   "label": "New bookmark"
+  },
+  "home/g:パン|mActionShowBookmarkManager": {
+   "size": "M",
+   "tooltip": "Opens the bookmark manager.",
+   "label": "Bookmarks"
+  },
+  "home/g:ズーム|mActionZoomIn": {
+   "tooltip": "Zooms in on the dragged area or the clicked place.",
+   "hidden": true,
+   "label": "Zoom In"
+  },
+  "home/g:ズーム|mActionZoomOut": {
+   "tooltip": "Zooms out around the clicked place.",
+   "hidden": true,
+   "label": "Zoom Out"
+  },
+  "home/g:ズーム|mActionZoomFullExtent": {
+   "tooltip": "Shows everything: all layers fit in the view.",
+   "label": "Zoom Full"
+  },
+  "home/g:ズーム|mActionZoomToSelected": {
+   "tooltip": "Fits the selected features in the view.",
+   "label": "Zoom to Selection"
+  },
+  "home/g:ズーム|mActionZoomToLayers": {
+   "tooltip": "Fits the selected layer(s) in the view.",
+   "label": "Zoom to Layer"
+  },
+  "home/g:ズーム|mActionZoomLast": {
+   "tooltip": "Goes back to the previous view.",
+   "label": "Zoom Last"
+  },
+  "home/g:ズーム|mActionZoomNext": {
+   "tooltip": "Goes forward to the next view.",
+   "label": "Zoom Next"
+  },
+  "home/g:ズーム|mActionZoomActualSize": {
+   "tooltip": "Zooms to the actual (100%) scale.",
+   "label": "Zoom to Native Resolution (100%)"
+  },
+  "home/g:地物情報|mActionIdentify": {
+   "label": "Show details",
+   "tooltip": "Click a feature on the map to see its attributes (information)."
+  },
+  "home/g:属性|mActionOpenTable": {
+   "tooltip": "Opens the attribute table (the table of information of the features).",
+   "group": "home/g:地物情報",
+   "label": "Open Attribute Table"
+  },
+  "home/g:地物情報|mActionMapTips": {
+   "label": "Show map tips",
+   "show_icon": false,
+   "tooltip": "Shows a pop-up of information when the mouse is over a feature.",
+   "hidden": true
+  },
+  "home/g:地物情報|mActionFeatureAction": {
+   "label": "Action",
+   "size": "M",
+   "tooltip": "Click a feature to run the action set for the layer."
+  },
+  "home/g:地物情報|mViewMenu>Measure": {
+   "size": "M",
+   "tooltip": "A menu of tools for measuring distance, area and angle.",
+   "label": "Measure"
+  },
+  "home/g:選択|mActionSelectFeatures": {
+   "tooltip": "Selects features by clicking or dragging on the map.",
+   "label": "Select Feature"
+  },
+  "home/g:選択|mActionSelectByForm": {
+   "label": "Select by search",
+   "size": "L",
+   "show_label": true,
+   "tooltip": "Selects features with conditions entered in a form."
+  },
+  "home/g:選択|mActionDeselectActiveLayer": {
+   "label": "Clear selection",
+   "size": "L",
+   "show_label": true,
+   "tooltip": "Clears the selection of the selected layer."
+  },
+  "home/g:選択|mActionSelectByExpression": {
+   "tooltip": "Selects features with an expression (a condition you write).",
+   "label": "Select Features by Expression"
+  },
+  "home/g:選択|mActionInvertSelection": {
+   "tooltip": "Swaps selected and unselected features.",
+   "label": "Invert Feature Selection"
+  },
+  "home/g:属性|mActionOpenFieldCalc": {
+   "tooltip": "Calculates or updates attribute values with a formula.",
+   "hidden": true,
+   "label": "Field calculator"
+  },
+  "home/g:属性|mActionStatisticalSummary": {
+   "tooltip": "Calculates totals, averages, maximums, ... of a number field.",
+   "hidden": true,
+   "label": "Statistics"
+  },
+  "home/g:属性|mMenuFilterTable": {
+   "hidden": true,
+   "tooltip": "Filters which rows the attribute table shows.",
+   "label": "Filter Table"
+  },
+  "view/g:マップビュー|mActionNewMapCanvas": {
+   "tooltip": "Opens another map view.",
+   "group": "user:69ddcfaba5c4",
+   "label": "New Map View"
+  },
+  "view/g:マップビュー|mViewMenu>3D Map Views": {
+   "group": "user:69ddcfaba5c4",
+   "tooltip": "Opens a 3D map view.",
+   "label": "3D Map Views"
+  },
+  "view/g:マップビュー|mActionDraw": {
+   "tooltip": "Redraws the map. Use it when the display looks broken.",
+   "group": "user:69ddcfaba5c4",
+   "label": "Refresh"
+  },
+  "view/g:マップビュー|mViewMenu>Preview Mode": {
+   "group": "user:69ddcfaba5c4",
+   "tooltip": "A menu for previewing the map as people with different color vision see it.",
+   "label": "Preview Mode"
+  },
+  "view/g:表示|mActionTemporalController": {
+   "tooltip": "Opens the controller for animating the map by date or time.",
+   "group": "user:0abe1686d7f6",
+   "label": "Temporal Controller"
+  },
+  "view/g:表示|mActionElevationController": {
+   "tooltip": "Opens the controller for showing the map by elevation.",
+   "group": "user:0abe1686d7f6",
+   "label": "Elevation Controller"
+  },
+  "vector/g:レイヤ|mNewLayerMenu": {
+   "size": "L",
+   "tooltip": "A menu for creating a new layer (GeoPackage, Shapefile, temporary layer and so on).",
+   "label": "New Layer"
+  },
+  "user:e2203ec1dc79": {
+   "label": "Editing mode ON",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Switch to start/stop editing the selected layer. You can change shapes and attributes only while editing.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionToggleEditing",
+   "default_label": "Toggle editing"
+  },
+  "user:f7bc2141747e": {
+   "label": "Save edits",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Saves your edits to the layer.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionSaveLayerEdits",
+   "default_label": "Save layer edits"
+  },
+  "vector/g:レイヤ|EnableSnappingAction": {
+   "hidden": true,
+   "tooltip": "Turns snapping (sticking to nearby vertices and lines) on or off. Handy for exact drawing.",
+   "label": "Enable snapping"
+  },
+  "user:dd6879bdb013": {
+   "label": "Attribute table",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Opens the attribute table (the table of information of the features).",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionOpenTable",
+   "default_label": "Attribute table"
+  },
+  "user:7828f3a93afe": {
+   "label": "Field calculator",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Calculates or updates attribute values with a formula.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionOpenFieldCalc",
+   "default_label": "Field calculator"
+  },
+  "home/more|mActionElevationProfile": {
+   "hidden": true,
+   "group": "vector/g:レイヤ",
+   "tooltip": "Opens the elevation profile (cross-section) panel.",
+   "label": "New Elevation Profile"
+  },
+  "raster/g:ジオリファレンサ|mActionShowGeoreferencer": {
+   "tooltip": "Gives coordinates to a scanned map or image so it fits the right place.",
+   "group": "raster/tb:mRasterToolBar",
+   "label": "Georeferencer"
+  },
+  "raster/g:ラスタ計算機|mActionShowRasterCalculator": {
+   "tooltip": "Calculates raster (image) values with a formula.",
+   "group": "raster/tb:mRasterToolBar",
+   "label": "Raster Calculator"
+  },
+  "raster/tb:mRasterToolBar|mActionLocalCumulativeCutStretch": {
+   "hidden": true,
+   "tooltip": "Automatically adjusts the brightness to the area you are viewing (cumulative cut).",
+   "label": "Local Cumulative Cut Stretch"
+  },
+  "raster/tb:mRasterToolBar|mActionFullCumulativeCutStretch": {
+   "hidden": true,
+   "tooltip": "Automatically adjusts the whole raster to a readable brightness (cumulative cut).",
+   "label": "Full Dataset Cumulative Cut Stretch"
+  },
+  "raster/tb:mRasterToolBar|mActionLocalHistogramStretch": {
+   "hidden": true,
+   "tooltip": "Stretches the brightness over the value range of the area you are viewing.",
+   "label": "Local Histogram Stretch"
+  },
+  "raster/tb:mRasterToolBar|mActionFullHistogramStretch": {
+   "hidden": true,
+   "tooltip": "Stretches the brightness over the full value range of the raster.",
+   "label": "Full Histogram Stretch"
+  },
+  "raster/tb:mRasterToolBar|mActionIncreaseBrightness": {
+   "hidden": true,
+   "tooltip": "Makes the raster brighter.",
+   "label": "Increase Brightness"
+  },
+  "raster/tb:mRasterToolBar|mActionDecreaseBrightness": {
+   "hidden": true,
+   "tooltip": "Makes the raster darker.",
+   "label": "Decrease Brightness"
+  },
+  "raster/tb:mRasterToolBar|mActionIncreaseContrast": {
+   "hidden": true,
+   "tooltip": "Raises the contrast (the difference between light and dark) of the raster.",
+   "label": "Increase Contrast"
+  },
+  "raster/tb:mRasterToolBar|mActionDecreaseContrast": {
+   "hidden": true,
+   "tooltip": "Lowers the contrast (the difference between light and dark) of the raster.",
+   "label": "Decrease Contrast"
+  },
+  "raster/tb:mRasterToolBar|mActionIncreaseGamma": {
+   "hidden": true,
+   "tooltip": "Brightens the midtones of the raster (raises the gamma).",
+   "label": "Increase Gamma"
+  },
+  "raster/tb:mRasterToolBar|mActionDecreaseGamma": {
+   "hidden": true,
+   "tooltip": "Darkens the midtones of the raster (lowers the gamma).",
+   "label": "Decrease Gamma"
+  },
+  "raster/menu:mRasterMenu|text:解析": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "A menu of raster analysis tools, such as slope, aspect and proximity.",
+   "label": "Analysis"
+  },
+  "raster/menu:mRasterMenu|text:投影法": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "A menu of tools that change the coordinate system of a raster, such as reprojecting.",
+   "label": "Projections"
+  },
+  "raster/menu:mRasterMenu|text:その他": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "A menu of other raster tools, such as merging and statistics.",
+   "label": "Other"
+  },
+  "raster/menu:mRasterMenu|text:抽出": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "A menu of tools that extract part of a raster, such as clipping and contours.",
+   "label": "Extraction"
+  },
+  "raster/menu:mRasterMenu|text:変換": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "A menu of raster conversion tools, such as converting to and from vector.",
+   "label": "Conversion"
+  },
+  "raster/menu:mRasterMenu|mProcessingUserMenu_native:alignrasters": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "Aligns the extent, resolution and coordinate system of several rasters.",
+   "label": "Align Rasters"
+  },
+  "user:1707dc777ada": {
+   "label": "Model designer...",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Chain analysis steps to build your own tool (a model).",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "modelerAction",
+   "default_label": "Model designer..."
+  },
+  "user:0a04c51ba4d9": {
+   "label": "Fix geometries",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Repairs invalid shapes, such as self-intersections.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:fixgeometries",
+   "default_label": "Fix geometries"
+  },
+  "user:9556c6644d68": {
+   "label": "Buffer",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Creates an area (buffer) of a given distance around features.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "mProcessingUserMenu_native:buffer",
+   "default_label": "Buffer..."
+  },
+  "user:3feafd0dbae6": {
+   "label": "Dissolve",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Merges shapes that share an attribute value into one (dissolve).",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:dissolve",
+   "default_label": "Dissolve"
+  },
+  "user:855fc9101fc9": {
+   "label": "Centroids",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Creates a point at the center of each polygon or line (centroid).",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:centroids",
+   "default_label": "Centroids"
+  },
+  "user:db3ac9c32300": {
+   "label": "Join attributes by location",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Adds attributes from another layer based on location, such as overlap.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:joinattributesbylocation",
+   "default_label": "Join attributes by location"
+  },
+  "user:22e032283f22": {
+   "label": "Join attributes by location (summary)",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Adds attributes of overlapping features, summarized as sum, mean and so on.",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:joinbylocationsummary",
+   "default_label": "Join attributes by location (summary)"
+  },
+  "user:1596680d44d6": {
+   "label": "Editing mode ON",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Switch to start/stop editing the selected layer. You can change shapes and attributes only while editing.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:e4b6da1c6c90",
+   "ref": "mActionToggleEditing",
+   "default_label": "Toggle editing"
+  },
+  "user:cca5518d81b8": {
+   "label": "Save edits",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Saves your edits to the layer.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:e4b6da1c6c90",
+   "ref": "mActionSaveLayerEdits",
+   "default_label": "Save layer edits"
+  },
+  "vector/tb:mDigitizeToolBar|mActionAddFeature": {
+   "size": "M",
+   "tooltip": "Click on the map to draw a new point, line or polygon.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Add feature"
+  },
+  "vector/tb:mDigitizeToolBar|mActionVertexToolActiveLayer": {
+   "size": "M",
+   "tooltip": "Moves vertices of the selected layer to reshape features.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Vertex Tool (Current Layer)"
+  },
+  "vector/tb:mDigitizeToolBar|mActionCopyFeatures": {
+   "tooltip": "Copies the selected features.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Copy Features"
+  },
+  "vector/tb:mDigitizeToolBar|mActionPasteFeatures": {
+   "tooltip": "Pastes the copied features.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Paste Features"
+  },
+  "vector/tb:mDigitizeToolBar|mActionCutFeatures": {
+   "tooltip": "Cuts the selected features.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Cut Features"
+  },
+  "vector/tb:mDigitizeToolBar|mActionDeleteSelected": {
+   "tooltip": "Deletes the selected features.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Delete Selected"
+  },
+  "vector/tb:mDigitizeToolBar|mActionUndo": {
+   "tooltip": "Undoes your last action.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Undo"
+  },
+  "vector/tb:mDigitizeToolBar|mActionRedo": {
+   "tooltip": "Redoes the action you undid.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Redo"
+  },
+  "vector/tb:mDigitizeToolBar|mActionAllEdits": {
+   "tooltip": "A menu of editing operations (save, discard, ...).",
+   "group": "user:e4b6da1c6c90",
+   "label": "Current Edits"
+  },
+  "vector/tb:mDigitizeToolBar|mActionDigitizeWithSegment": {
+   "tooltip": "Switches between drawing straight segments and curves.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Digitize with Segment"
+  },
+  "vector/tb:mDigitizeToolBar|mActionMultiEditAttributes": {
+   "tooltip": "Changes attributes of several selected features at once.",
+   "group": "user:e4b6da1c6c90",
+   "label": "Modify Attributes of Selected Features"
+  },
+  "user:368a680b8560": {
+   "label": "Snapping mode ON",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Turns snapping (sticking to nearby vertices and lines) on or off. Handy for exact drawing.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "EnableSnappingAction",
+   "default_label": "Toggle snapping"
+  },
+  "project/g:プロジェクト設定|mActionSnappingOptions": {
+   "tooltip": "Sets what the snapping sticks to and how far.",
+   "group": "user:7532e34d9a00",
+   "label": "Snapping Options"
+  },
+  "user:d2ff143fc8fb": {
+   "label": "Tracing mode ON",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Draws new shapes by tracing existing lines.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "EnableTracingAction",
+   "default_label": "Enable tracing"
+  },
+  "user:d9092b841be2": {
+   "label": "Topological editing",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Moves shared borders together so that shapes stay consistent.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "TopologicalEditingAction",
+   "default_label": "Topological editing"
+  },
+  "user:6faa24a49cfc": {
+   "label": "Snap to intersection",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Also snaps to the crossing points of lines.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "IntersectionSnappingAction",
+   "default_label": "Snap to intersection"
+  },
+  "user:85da5829bb84": {
+   "label": "Self-snapping",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Also snaps to the vertices of the shape being drawn.",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "SelfSnappingAction",
+   "default_label": "Self-snapping"
+  },
+  "vector/tb:mAdvancedDigitizeToolBar|mEnableAction": {
+   "group": "vector/tb:mShapeDigitizeToolBar",
+   "tooltip": "Turns on the advanced digitizing tools (a panel for drawing with typed coordinates and angles).",
+   "label": "Enable Advanced Digitizing"
+  },
+  "styling/g:レイヤスタイル|dock:LayerStyling": {
+   "label": "Open panel",
+   "show_label": false,
+   "tooltip": "Opens the panel for changing a layer's look (colors, labels) while watching the map."
+  },
+  "mesh/g:メッシュ計算機|mActionShowMeshCalculator": {
+   "hidden": true,
+   "tooltip": "Opens the tool for calculating with mesh data.",
+   "label": "Mesh Calculator"
+  },
+  "mesh/tb:mMeshToolBar|widget:メッシュ要素をデジタイズ": {
+   "hidden": true,
+   "tooltip": "Draws and edits mesh elements (vertices, edges, faces).",
+   "label": "Digitize Mesh Elements"
+  },
+  "mesh/tb:mMeshToolBar|ActionMeshSelectByPolygon": {
+   "hidden": true,
+   "tooltip": "Draw a polygon to select mesh elements (vertices, edges, faces).",
+   "label": "Select Mesh by Polygon"
+  },
+  "mesh/tb:mMeshToolBar|text:Transform Vertices Coordinates": {
+   "hidden": true,
+   "tooltip": "Transforms the coordinates of mesh vertices in bulk with an expression.",
+   "label": "Transform Vertices Coordinates"
+  },
+  "mesh/tb:mMeshToolBar|widget:選択されたジオメトリで強制": {
+   "hidden": true,
+   "tooltip": "Forces the mesh to follow the shape of the selected geometry.",
+   "label": "Enforce with Selected Geometry"
+  },
+  "mesh/menu:mMeshMenu|text:面と点を再インデックス化": {
+   "hidden": true,
+   "tooltip": "Renumbers the faces and vertices of a mesh to tidy the data.",
+   "label": "Reindex Faces and Vertices"
+  }
+ },
+ "deleted": {
+  "tabs": [
+   "view",
+   "vector",
+   "gps"
+  ],
+  "groups": [
+   "project/g:新規",
+   "home/g:レイヤ",
+   "home/more",
+   "view/g:マップビュー",
+   "view/g:表示",
+   "view/g:全体図",
+   "view/g:プロセシング",
+   "raster/g:ジオリファレンサ",
+   "raster/g:ラスタ計算機",
+   "raster/menu:mRasterMenu",
+   "vector/tb:mDigitizeToolBar",
+   "gps/tb:mGpsToolBar"
+  ],
+  "items": [
+   "home/g:レイヤ|mActionDataSourceManager",
+   "view/g:全体図|dock:Overview",
+   "view/g:全体図|mActionAddToOverview",
+   "view/g:全体図|mActionAddAllToOverview",
+   "view/g:全体図|mActionRemoveAllFromOverview",
+   "view/g:プロセシング|toolboxAction",
+   "vector/g:レイヤ|mActionToggleEditing",
+   "vector/tb:mDigitizeToolBar|mActionSaveLayerEdits",
+   "gps/tb:mGpsToolBar|text:GPCに接続",
+   "gps/tb:mGpsToolBar|text:再センタリング",
+   "gps/tb:mGpsToolBar|widget:GPSデジタイズによる地物は 福岡県 市街地再開発事業 一覧 [CSV] に保存されます",
+   "gps/tb:mGpsToolBar|text:トラック点を追加",
+   "gps/tb:mGpsToolBar|text:ロケーションに点地物を作成",
+   "gps/tb:mGpsToolBar|text:トラックをリセット",
+   "gps/tb:mGpsToolBar|text:情報",
+   "gps/tb:mGpsToolBar|widget:設定"
+  ]
+ },
+ "tab_order": [
+  "project",
+  "home",
+  "raster",
+  "user:383b929391c1",
+  "styling",
+  "plugins",
+  "mesh"
+ ],
+ "quick": [
+  {
+   "ref": "mActionOpenProject",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Opens a project you saved before."
+  },
+  {
+   "ref": "mActionSaveProject",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Saves your current work into the project file."
+  },
+  {
+   "ref": "mActionSaveLayerEdits",
+   "default_label": "Save layer edits",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Saves your edits to the layer."
+  },
+  {
+   "ref": "mActionSelectFeatures",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Selects features by clicking or dragging on the map."
+  },
+  {
+   "ref": "mActionIdentify",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Click a feature on the map to see its attributes (information)."
+  },
+  {
+   "ref": "toolboxAction",
+   "default_label": "Toolbox",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "Opens the Processing toolbox (the list of analysis tools)."
+  }
+ ],
+ "right": {
+  "settings": {
+   "icon": "",
+   "tooltip": ""
+  },
+  "menubar": {
+   "icon": "",
+   "tooltip": ""
+  },
+  "toggle": {
+   "icon": "",
+   "tooltip": ""
+  },
+  "menu": {
+   "icon": "",
+   "tooltip": ""
+  }
+ },
+ "options": {
+  "quick_size": "M",
+  "show_on_startup": true,
+  "tooltip_mode": "custom_qgis",
+  "move_box": true,
+  "move_tab": true,
+  "move_group": true,
+  "move_button": true,
+  "fonts": {
+   "tab": {
+    "family": "HG丸ｺﾞｼｯｸM-PRO",
+    "size": 14,
+    "bold": true,
+    "color": ""
+   },
+   "group": {
+    "family": "BIZ UDPゴシック",
+    "size": 12,
+    "bold": true,
+    "color": ""
+   },
+   "button": {
+    "family": "",
+    "size": 0,
+    "bold": false,
+    "color": ""
+   }
+  }
+ }
+}

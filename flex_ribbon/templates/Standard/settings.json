@@ -1,0 +1,1135 @@
+{
+ "version": 2,
+ "tabs": {
+  "project": {
+   "order": [
+    "project/g:開く",
+    "project/g:保存",
+    "project/g:プロジェクト設定",
+    "project/g:レイアウト",
+    "project/g:インポート/エクスポート"
+   ]
+  },
+  "home": {
+   "order": [
+    "home/g:パン",
+    "home/g:ズーム",
+    "home/g:地物情報",
+    "home/g:選択",
+    "home/g:属性",
+    "user:69ddcfaba5c4",
+    "user:0abe1686d7f6"
+   ]
+  },
+  "raster": {
+   "title": "レイヤ",
+   "order": [
+    "vector/g:レイヤ",
+    "raster/tb:mRasterToolBar",
+    "vector/g:プロセシング"
+   ]
+  },
+  "user:383b929391c1": {
+   "title": "図形編集",
+   "hidden": false,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "order": [
+    "user:e4b6da1c6c90",
+    "vector/g:選択",
+    "user:7532e34d9a00",
+    "vector/tb:mAdvancedDigitizeToolBar",
+    "vector/tb:mShapeDigitizeToolBar"
+   ]
+  },
+  "mesh": {
+   "hidden": true
+  }
+ },
+ "groups": {
+  "project/g:開く": {
+   "title": "プロジェクトを開く",
+   "order": [
+    "project/g:新規|mActionNewProject",
+    "project/g:開く|mActionOpenProject"
+   ]
+  },
+  "project/g:保存": {
+   "order": [
+    "project/g:保存|mActionSaveProject",
+    "project/g:保存|mActionSaveProjectAs",
+    "project/g:保存|mActionRevertProject",
+    "user:df0f4eecb055"
+   ]
+  },
+  "project/g:プロジェクト設定": {
+   "order": [
+    "project/g:プロジェクト設定|mActionProjectProperties",
+    "project/g:プロジェクト設定|mActionStyleManager",
+    "project/g:プロジェクト設定|mProjectMenu>Models",
+    "user:ecaa9c184677"
+   ]
+  },
+  "project/g:レイアウト": {
+   "order": [
+    "project/g:レイアウト|mActionShowLayoutManager",
+    "project/g:レイアウト|mActionNewPrintLayout",
+    "project/g:レイアウト|mActionNewReport"
+   ]
+  },
+  "project/g:インポート/エクスポート": {
+   "title": "エクスポート"
+  },
+  "home/g:地物情報": {
+   "order": [
+    "home/g:地物情報|mActionIdentify",
+    "home/g:属性|mActionOpenTable",
+    "home/g:地物情報|mActionMapTips",
+    "home/g:地物情報|mActionFeatureAction",
+    "home/g:地物情報|mViewMenu>Measure"
+   ]
+  },
+  "home/g:選択": {
+   "order": [
+    "home/g:選択|mActionSelectFeatures",
+    "home/g:選択|mActionSelectByForm",
+    "home/g:選択|mActionDeselectActiveLayer",
+    "home/g:選択|mActionSelectByExpression",
+    "home/g:選択|mActionInvertSelection"
+   ]
+  },
+  "home/g:属性": {
+   "hidden": true,
+   "order": [
+    "home/g:属性|mActionOpenFieldCalc",
+    "home/g:属性|mActionStatisticalSummary",
+    "home/g:属性|mMenuFilterTable"
+   ]
+  },
+  "user:69ddcfaba5c4": {
+   "title": "ビュー",
+   "hidden": true,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "home",
+   "order": [
+    "view/g:マップビュー|mActionNewMapCanvas",
+    "view/g:マップビュー|mViewMenu>3D Map Views",
+    "view/g:マップビュー|mActionDraw",
+    "view/g:マップビュー|mViewMenu>Preview Mode"
+   ]
+  },
+  "user:0abe1686d7f6": {
+   "title": "コントローラ",
+   "hidden": true,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "home",
+   "order": [
+    "view/g:表示|mActionTemporalController",
+    "view/g:表示|mActionElevationController"
+   ]
+  },
+  "vector/g:レイヤ": {
+   "title": "ベクタレイヤ",
+   "tab": "raster",
+   "order": [
+    "vector/g:レイヤ|mNewLayerMenu",
+    "user:e2203ec1dc79",
+    "user:f7bc2141747e",
+    "vector/g:レイヤ|EnableSnappingAction",
+    "user:dd6879bdb013",
+    "user:7828f3a93afe",
+    "home/more|mActionElevationProfile"
+   ]
+  },
+  "raster/tb:mRasterToolBar": {
+   "title": "ラスタレイヤ",
+   "order": [
+    "raster/g:ジオリファレンサ|mActionShowGeoreferencer",
+    "raster/g:ラスタ計算機|mActionShowRasterCalculator",
+    "raster/tb:mRasterToolBar|mActionLocalCumulativeCutStretch",
+    "raster/tb:mRasterToolBar|mActionFullCumulativeCutStretch",
+    "raster/tb:mRasterToolBar|mActionLocalHistogramStretch",
+    "raster/tb:mRasterToolBar|mActionFullHistogramStretch",
+    "raster/tb:mRasterToolBar|mActionIncreaseBrightness",
+    "raster/tb:mRasterToolBar|mActionDecreaseBrightness",
+    "raster/tb:mRasterToolBar|mActionIncreaseContrast",
+    "raster/tb:mRasterToolBar|mActionDecreaseContrast",
+    "raster/tb:mRasterToolBar|mActionIncreaseGamma",
+    "raster/tb:mRasterToolBar|mActionDecreaseGamma",
+    "raster/menu:mRasterMenu|text:解析",
+    "raster/menu:mRasterMenu|text:投影法",
+    "raster/menu:mRasterMenu|text:その他",
+    "raster/menu:mRasterMenu|text:抽出",
+    "raster/menu:mRasterMenu|text:変換",
+    "raster/menu:mRasterMenu|mProcessingUserMenu_native:alignrasters"
+   ]
+  },
+  "vector/g:プロセシング": {
+   "title": "解析",
+   "tab": "raster",
+   "order": [
+    "vector/g:プロセシング|toolboxAction",
+    "user:1707dc777ada",
+    "user:0a04c51ba4d9",
+    "user:9556c6644d68",
+    "user:3feafd0dbae6",
+    "user:855fc9101fc9",
+    "user:db3ac9c32300",
+    "user:22e032283f22"
+   ]
+  },
+  "user:e4b6da1c6c90": {
+   "title": "基本編集ツール",
+   "hidden": false,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "user:383b929391c1",
+   "order": [
+    "user:1596680d44d6",
+    "user:cca5518d81b8",
+    "vector/tb:mDigitizeToolBar|mActionAddFeature",
+    "vector/tb:mDigitizeToolBar|mActionVertexToolActiveLayer",
+    "vector/tb:mDigitizeToolBar|mActionCopyFeatures",
+    "vector/tb:mDigitizeToolBar|mActionPasteFeatures",
+    "vector/tb:mDigitizeToolBar|mActionCutFeatures",
+    "vector/tb:mDigitizeToolBar|mActionDeleteSelected",
+    "vector/tb:mDigitizeToolBar|mActionUndo",
+    "vector/tb:mDigitizeToolBar|mActionRedo",
+    "vector/tb:mDigitizeToolBar|mActionAllEdits",
+    "vector/tb:mDigitizeToolBar|mActionDigitizeWithSegment",
+    "vector/tb:mDigitizeToolBar|mActionMultiEditAttributes"
+   ]
+  },
+  "vector/g:選択": {
+   "title": "地物の選択",
+   "tab": "user:383b929391c1"
+  },
+  "user:7532e34d9a00": {
+   "title": "スナップ",
+   "hidden": false,
+   "show_title": true,
+   "color": "",
+   "icon": "",
+   "custom": true,
+   "tab": "user:383b929391c1",
+   "order": [
+    "user:368a680b8560",
+    "project/g:プロジェクト設定|mActionSnappingOptions",
+    "user:d2ff143fc8fb",
+    "user:d9092b841be2",
+    "user:6faa24a49cfc",
+    "user:85da5829bb84"
+   ]
+  },
+  "vector/tb:mAdvancedDigitizeToolBar": {
+   "title": "高度編集ツール",
+   "tab": "user:383b929391c1",
+   "order": [
+    "vector/tb:mAdvancedDigitizeToolBar|mActionMoveFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionRotateFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionScaleFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionSimplifyFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionAddRing",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionAddPart",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionFillRing",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionDeleteRing",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionDeletePart",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionReshapeFeatures",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionOffsetCurve",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionReverseLine",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionTrimExtendFeature",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionSplitFeatures",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionSplitParts",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionMergeFeatures",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionMergeFeatureAttributes",
+    "vector/tb:mAdvancedDigitizeToolBar|mActionRotatePointSymbols"
+   ]
+  },
+  "vector/tb:mShapeDigitizeToolBar": {
+   "title": "高度作図ツール",
+   "tab": "user:383b929391c1",
+   "order": [
+    "vector/tb:mAdvancedDigitizeToolBar|mEnableAction",
+    "vector/tb:mShapeDigitizeToolBar|widget:Circular string by radius",
+    "vector/tb:mShapeDigitizeToolBar|widget:２点から円",
+    "vector/tb:mShapeDigitizeToolBar|widget:中心と２点から楕円",
+    "vector/tb:mShapeDigitizeToolBar|widget:中心と点から長方形",
+    "vector/tb:mShapeDigitizeToolBar|widget:２点から正多角形"
+   ]
+  },
+  "mesh/g:メッシュ計算機": {
+   "hidden": true
+  },
+  "mesh/tb:mMeshToolBar": {
+   "hidden": true
+  },
+  "mesh/menu:mMeshMenu": {
+   "hidden": true
+  }
+ },
+ "items": {
+  "project/g:インポート/エクスポート|mActionDxfExport": {
+   "tooltip": "レイヤをDXF（CAD）形式で書き出します。",
+   "label": "プロジェクトをDXFにエクスポート"
+  },
+  "project/g:インポート/エクスポート|mActionDwgImport": {
+   "tooltip": "DWG（CAD）ファイルをGeoPackageに取り込みます。",
+   "label": "DWG/DXFからレイヤをインポート"
+  },
+  "home/g:地物情報|ActionFeatureAction": {
+   "tooltip": "クリックした地物に設定された動作（URLを開くなど）を実行します。",
+   "label": "地物アクションを実行"
+  },
+  "gps/tb:mGpsToolBar|widget:GPSデジタイズ用レイヤを設定": {
+   "hidden": true,
+   "tooltip": "GPSで作った地物を保存するレイヤを選びます。",
+   "label": "GPSデジタイズ用レイヤを設定"
+  },
+  "gps/tb:mGpsToolBar|text:トラックから地物を作成": {
+   "hidden": true,
+   "tooltip": "GPSの記録（トラック）から、線の地物を作ります。",
+   "label": "トラックから地物を作成"
+  },
+  "project/g:新規|mActionNewProject": {
+   "label": "新規プロジェクト",
+   "size": "M",
+   "tooltip": "新しい空のプロジェクト（地図の作業ファイル）を作ります。",
+   "group": "project/g:開く"
+  },
+  "project/g:開く|mActionOpenProject": {
+   "label": "保存されたプロジェクト",
+   "size": "M",
+   "tooltip": "保存してあるプロジェクトを開きます。"
+  },
+  "project/g:保存|mActionSaveProject": {
+   "tooltip": "今の作業内容を、プロジェクトファイルに上書き保存します。",
+   "label": "保存"
+  },
+  "project/g:保存|mActionSaveProjectAs": {
+   "tooltip": "今のプロジェクトを、別の名前や場所に保存します。",
+   "label": "名前をつけて保存"
+  },
+  "project/g:保存|mActionRevertProject": {
+   "tooltip": "最後に保存した状態まで戻します。保存していない変更は消えます。",
+   "label": "元に戻す"
+  },
+  "user:df0f4eecb055": {
+   "label": "やり直す",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "取り消した操作をやり直します。",
+   "hidden": false,
+   "custom": true,
+   "group": "project/g:保存",
+   "ref": "mActionRedo",
+   "default_label": "やり直す"
+  },
+  "project/g:プロジェクト設定|mActionProjectProperties": {
+   "size": "S",
+   "tooltip": "プロジェクト全体の設定（座標系・背景色・単位など）を開きます。",
+   "label": "プロパティ"
+  },
+  "project/g:プロジェクト設定|mActionStyleManager": {
+   "tooltip": "色や記号の見た目（スタイル）を保存・管理します。",
+   "label": "スタイルマネージャ"
+  },
+  "project/g:プロジェクト設定|mProjectMenu>Models": {
+   "hidden": true,
+   "tooltip": "プロジェクトに保存したモデル（処理の手順）の一覧です。",
+   "label": "モデル"
+  },
+  "user:ecaa9c184677": {
+   "label": "モデルデザイナ...",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "解析の手順をつなげて、自分用のツール（モデル）を作ります。",
+   "hidden": false,
+   "custom": true,
+   "group": "project/g:プロジェクト設定",
+   "ref": "modelerAction",
+   "default_label": "モデルデザイナ..."
+  },
+  "project/g:レイアウト|mActionShowLayoutManager": {
+   "label": "レイアウト管理",
+   "size": "L",
+   "tooltip": "印刷用の地図レイアウトの一覧を開き、新規作成や編集ができます。"
+  },
+  "project/g:レイアウト|mActionNewPrintLayout": {
+   "tooltip": "印刷・PDF用の地図レイアウトを新しく作ります。",
+   "label": "新規印刷レイアウト"
+  },
+  "project/g:レイアウト|mActionNewReport": {
+   "tooltip": "複数ページのレポートを新しく作ります。",
+   "hidden": true,
+   "label": "新規レポート"
+  },
+  "project/g:インポート/エクスポート|mActionSaveMapAsImage": {
+   "label": "画像",
+   "size": "M",
+   "tooltip": "今の地図の表示を画像ファイル（PNGなど）に書き出します。"
+  },
+  "project/g:インポート/エクスポート|mActionSaveMapAsPdf": {
+   "label": "PDF",
+   "size": "M",
+   "tooltip": "今の地図の表示をPDFに書き出します。"
+  },
+  "project/g:インポート/エクスポート|text:DWG/DXF": {
+   "hidden": true,
+   "tooltip": "CADのファイル（DWG・DXF）を取り込んだり、書き出したりするメニューです。",
+   "label": "DWG/DXF"
+  },
+  "home/g:パン|mActionPan": {
+   "label": "移動",
+   "tooltip": "ドラッグして、地図の表示位置を動かします。"
+  },
+  "home/g:パン|mActionPanToSelected": {
+   "label": "選択部分に移動",
+   "tooltip": "選択した地物が中心に来るよう、表示位置を動かします。",
+   "hidden": true
+  },
+  "home/g:パン|mActionNewBookmark": {
+   "size": "M",
+   "tooltip": "今の表示範囲を「ブックマーク」として記録します。",
+   "label": "新規ブックマーク"
+  },
+  "home/g:パン|mActionShowBookmarkManager": {
+   "size": "M",
+   "tooltip": "ブックマークの一覧を開き、整理します。",
+   "label": "ブックマーク管理"
+  },
+  "home/g:ズーム|mActionZoomIn": {
+   "tooltip": "ドラッグした範囲、またはクリックした場所を拡大します。",
+   "hidden": true,
+   "label": "拡大"
+  },
+  "home/g:ズーム|mActionZoomOut": {
+   "tooltip": "クリックした場所を中心に縮小します。",
+   "hidden": true,
+   "label": "縮小"
+  },
+  "home/g:ズーム|mActionZoomFullExtent": {
+   "tooltip": "すべてのレイヤが見えるように表示します。",
+   "label": "全域表示"
+  },
+  "home/g:ズーム|mActionZoomToSelected": {
+   "tooltip": "選択した地物が収まるように表示します。",
+   "label": "選択部分にズーム"
+  },
+  "home/g:ズーム|mActionZoomToLayers": {
+   "tooltip": "選んだレイヤ全体が見えるように表示します。",
+   "label": "レイヤの領域にズーム"
+  },
+  "home/g:ズーム|mActionZoomLast": {
+   "tooltip": "ひとつ前の表示範囲に戻ります。",
+   "label": "直前の表示領域にズーム"
+  },
+  "home/g:ズーム|mActionZoomNext": {
+   "tooltip": "戻る前の表示範囲に進みます。",
+   "label": "次の表示領域にズーム"
+  },
+  "home/g:ズーム|mActionZoomActualSize": {
+   "tooltip": "縮尺を1:1（実際の大きさ）に近づけます。",
+   "label": "ネイティブ解像度にズーム（100%）"
+  },
+  "home/g:地物情報|mActionIdentify": {
+   "label": "詳細を表示",
+   "tooltip": "地図上の地物をクリックして、その属性（情報）を見ます。"
+  },
+  "home/g:属性|mActionOpenTable": {
+   "tooltip": "レイヤの属性テーブル（地物の情報の表）を開きます。",
+   "group": "home/g:地物情報",
+   "label": "属性テーブルを開く"
+  },
+  "home/g:地物情報|mActionMapTips": {
+   "label": "地物のTipsを表示",
+   "show_icon": false,
+   "tooltip": "地物の上にマウスを置くと、情報を吹き出しで表示します。",
+   "hidden": true
+  },
+  "home/g:地物情報|mActionFeatureAction": {
+   "label": "アクション",
+   "size": "M",
+   "tooltip": "地物をクリックして、レイヤに設定したアクションを実行します。"
+  },
+  "home/g:地物情報|mViewMenu>Measure": {
+   "size": "M",
+   "tooltip": "距離・面積・角度を測るツールのメニューです。",
+   "label": "計測"
+  },
+  "home/g:選択|mActionSelectFeatures": {
+   "tooltip": "地図上でクリックまたはドラッグして、地物を選択します。",
+   "label": "地物を選択"
+  },
+  "home/g:選択|mActionSelectByForm": {
+   "label": "検索して選択",
+   "size": "L",
+   "show_label": true,
+   "tooltip": "入力フォームから条件を指定して、地物を選択します。"
+  },
+  "home/g:選択|mActionDeselectActiveLayer": {
+   "label": "選択を解除",
+   "size": "L",
+   "show_label": true,
+   "tooltip": "選んだレイヤの選択を解除します。"
+  },
+  "home/g:選択|mActionSelectByExpression": {
+   "tooltip": "式（条件）を書いて、地物を選択します。",
+   "label": "式による地物選択"
+  },
+  "home/g:選択|mActionInvertSelection": {
+   "tooltip": "選択と非選択を入れ替えます。",
+   "label": "地物選択を反転"
+  },
+  "home/g:属性|mActionOpenFieldCalc": {
+   "tooltip": "計算式を使って、属性テーブルの値を計算・更新します。",
+   "hidden": true,
+   "label": "フィールド計算機"
+  },
+  "home/g:属性|mActionStatisticalSummary": {
+   "tooltip": "数値フィールドの合計・平均・最大などを計算します。",
+   "hidden": true,
+   "label": "統計"
+  },
+  "home/g:属性|mMenuFilterTable": {
+   "hidden": true,
+   "tooltip": "属性テーブルに表示する行を、条件で絞り込みます。",
+   "label": "テーブルをフィルタ"
+  },
+  "view/g:マップビュー|mActionNewMapCanvas": {
+   "tooltip": "もうひとつ別の地図ビューを開きます。",
+   "group": "user:69ddcfaba5c4",
+   "label": "新規マップビュー"
+  },
+  "view/g:マップビュー|mViewMenu>3D Map Views": {
+   "group": "user:69ddcfaba5c4",
+   "tooltip": "3D地図ビューを開きます。",
+   "label": "3Dマップビュー"
+  },
+  "view/g:マップビュー|mActionDraw": {
+   "tooltip": "地図を描き直します。表示が乱れたときに使います。",
+   "group": "user:69ddcfaba5c4",
+   "label": "再読み込み"
+  },
+  "view/g:マップビュー|mViewMenu>Preview Mode": {
+   "group": "user:69ddcfaba5c4",
+   "tooltip": "色覚の見え方（色のシミュレーション）で、地図を確認するメニューです。",
+   "label": "プレビューモード"
+  },
+  "view/g:表示|mActionTemporalController": {
+   "tooltip": "日付や時刻で地図をアニメーション表示する操作盤を開きます。",
+   "group": "user:0abe1686d7f6",
+   "label": "時系列コントローラ"
+  },
+  "view/g:表示|mActionElevationController": {
+   "tooltip": "標高（高さ）に合わせて表示する範囲を切り替える操作盤を開きます。",
+   "group": "user:0abe1686d7f6",
+   "label": "標高コントローラ"
+  },
+  "vector/g:レイヤ|mNewLayerMenu": {
+   "size": "L",
+   "tooltip": "新しいレイヤ（GeoPackage・シェープファイル・一時レイヤなど）を作るメニューです。",
+   "label": "新規レイヤ"
+  },
+  "user:e2203ec1dc79": {
+   "label": "編集モードON",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "選んだレイヤの編集を始める／終えるスイッチです。編集中だけ図形や属性を変更できます。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionToggleEditing",
+   "default_label": "編集モードを切り替え"
+  },
+  "user:f7bc2141747e": {
+   "label": "編集内容を保存",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "編集した内容をレイヤに保存します。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionSaveLayerEdits",
+   "default_label": "レイヤ編集内容を保存"
+  },
+  "vector/g:レイヤ|EnableSnappingAction": {
+   "hidden": true,
+   "tooltip": "スナップ（近くの頂点や線に吸い付く機能）のON/OFFです。正確に描くときに便利です。",
+   "label": "スナップを有効化"
+  },
+  "user:dd6879bdb013": {
+   "label": "属性テーブル",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "レイヤの属性テーブル（地物の情報の表）を開きます。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionOpenTable",
+   "default_label": "属性テーブル"
+  },
+  "user:7828f3a93afe": {
+   "label": "フィールド計算機",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "計算式を使って、属性テーブルの値を計算・更新します。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:レイヤ",
+   "ref": "mActionOpenFieldCalc",
+   "default_label": "フィールド計算機"
+  },
+  "home/more|mActionElevationProfile": {
+   "hidden": true,
+   "group": "vector/g:レイヤ",
+   "tooltip": "標高プロファイル（断面図）のパネルを開きます。",
+   "label": "新規標高断面図"
+  },
+  "raster/g:ジオリファレンサ|mActionShowGeoreferencer": {
+   "tooltip": "スキャンした地図や画像に座標を与えて、地図上の正しい位置に合わせます。",
+   "group": "raster/tb:mRasterToolBar",
+   "label": "ジオリファレンサ"
+  },
+  "raster/g:ラスタ計算機|mActionShowRasterCalculator": {
+   "tooltip": "ラスタ（画像）データの値を、式で計算します。",
+   "group": "raster/tb:mRasterToolBar",
+   "label": "ラスタ計算機"
+  },
+  "raster/tb:mRasterToolBar|mActionLocalCumulativeCutStretch": {
+   "hidden": true,
+   "tooltip": "いま見ている範囲の値から、見やすい明るさに自動で調整します（累積カット）。",
+   "label": "表示範囲内でヒストグラムの累積的カットと引き伸ばし"
+  },
+  "raster/tb:mRasterToolBar|mActionFullCumulativeCutStretch": {
+   "hidden": true,
+   "tooltip": "ラスタ全体の値から、見やすい明るさに自動で調整します（累積カット）。",
+   "label": "レイヤ全体のヒストグラムの累積的カットと引き伸ばし"
+  },
+  "raster/tb:mRasterToolBar|mActionLocalHistogramStretch": {
+   "hidden": true,
+   "tooltip": "いま見ている範囲の値の幅いっぱいに、明るさを広げます。",
+   "label": "ヒストグラムを表示領域の延長"
+  },
+  "raster/tb:mRasterToolBar|mActionFullHistogramStretch": {
+   "hidden": true,
+   "tooltip": "ラスタ全体の値の範囲いっぱいに、明るさを広げます。",
+   "label": "ヒストグラムをデータセット全域に延長する"
+  },
+  "raster/tb:mRasterToolBar|mActionIncreaseBrightness": {
+   "hidden": true,
+   "tooltip": "ラスタ（画像）を明るくします。",
+   "label": "明るくする"
+  },
+  "raster/tb:mRasterToolBar|mActionDecreaseBrightness": {
+   "hidden": true,
+   "tooltip": "ラスタ（画像）を暗くします。",
+   "label": "暗くする"
+  },
+  "raster/tb:mRasterToolBar|mActionIncreaseContrast": {
+   "hidden": true,
+   "tooltip": "ラスタのコントラスト（明暗の差）を上げます。",
+   "label": "コントラストを強くする"
+  },
+  "raster/tb:mRasterToolBar|mActionDecreaseContrast": {
+   "hidden": true,
+   "tooltip": "ラスタのコントラスト（明暗の差）を下げます。",
+   "label": "コントラストを弱くする"
+  },
+  "raster/tb:mRasterToolBar|mActionIncreaseGamma": {
+   "hidden": true,
+   "tooltip": "ラスタの中間の明るさを明るくします（ガンマ値を上げる）。",
+   "label": "ガンマを大きく"
+  },
+  "raster/tb:mRasterToolBar|mActionDecreaseGamma": {
+   "hidden": true,
+   "tooltip": "ラスタの中間の明るさを暗くします（ガンマ値を下げる）。",
+   "label": "ガンマを小さく"
+  },
+  "raster/menu:mRasterMenu|text:解析": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "ラスタを分析する処理（傾斜・向き・近接など）のメニューです。",
+   "label": "解析"
+  },
+  "raster/menu:mRasterMenu|text:投影法": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "ラスタの座標系を変える処理（再投影・ワープなど）のメニューです。",
+   "label": "投影法"
+  },
+  "raster/menu:mRasterMenu|text:その他": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "ラスタのその他の処理（結合・統計など）をまとめたメニューです。",
+   "label": "その他"
+  },
+  "raster/menu:mRasterMenu|text:抽出": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "ラスタの一部を取り出す処理（クリップ・等高線など）のメニューです。",
+   "label": "抽出"
+  },
+  "raster/menu:mRasterMenu|text:変換": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "ラスタの形式を変える処理（ベクタ化・ラスタ化など）のメニューです。",
+   "label": "変換"
+  },
+  "raster/menu:mRasterMenu|mProcessingUserMenu_native:alignrasters": {
+   "hidden": true,
+   "group": "raster/tb:mRasterToolBar",
+   "tooltip": "複数のラスタの範囲・解像度・座標系をそろえます。",
+   "label": "ラスタを整列"
+  },
+  "user:1707dc777ada": {
+   "label": "モデルデザイナ...",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "解析の手順をつなげて、自分用のツール（モデル）を作ります。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "modelerAction",
+   "default_label": "モデルデザイナ..."
+  },
+  "user:0a04c51ba4d9": {
+   "label": "ジオメトリを修復",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "壊れた図形（自己交差など）を直します。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:fixgeometries",
+   "default_label": "ジオメトリを修復"
+  },
+  "user:9556c6644d68": {
+   "label": "バッファ",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "地物のまわりに、指定した距離の範囲（バッファ）を作ります。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "mProcessingUserMenu_native:buffer",
+   "default_label": "バッファ（buffer）..."
+  },
+  "user:3feafd0dbae6": {
+   "label": "融合",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "同じ属性の図形を1つにまとめます（融合）。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:dissolve",
+   "default_label": "融合（dissolve）"
+  },
+  "user:855fc9101fc9": {
+   "label": "重心",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "面や線の中心に点を作ります（重心）。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:centroids",
+   "default_label": "重心"
+  },
+  "user:db3ac9c32300": {
+   "label": "属性の空間結合",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "重なりなどの位置関係をもとに、別のレイヤの属性を付け加えます。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:joinattributesbylocation",
+   "default_label": "属性の空間結合"
+  },
+  "user:22e032283f22": {
+   "label": "属性の空間結合（集計つき）",
+   "size": "M",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "重なる地物の属性を、合計や平均などにまとめて付け加えます。",
+   "hidden": false,
+   "custom": true,
+   "group": "vector/g:プロセシング",
+   "ref": "alg:native:joinbylocationsummary",
+   "default_label": "属性の空間結合（集計つき）"
+  },
+  "user:1596680d44d6": {
+   "label": "編集モードON",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "選んだレイヤの編集を始める／終えるスイッチです。編集中だけ図形や属性を変更できます。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:e4b6da1c6c90",
+   "ref": "mActionToggleEditing",
+   "default_label": "編集モードを切り替え"
+  },
+  "user:cca5518d81b8": {
+   "label": "編集内容を保存",
+   "size": "L",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "編集した内容をレイヤに保存します。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:e4b6da1c6c90",
+   "ref": "mActionSaveLayerEdits",
+   "default_label": "レイヤ編集内容を保存"
+  },
+  "vector/tb:mDigitizeToolBar|mActionAddFeature": {
+   "size": "M",
+   "tooltip": "地図上をクリックして、点・線・面を新しく描きます。",
+   "group": "user:e4b6da1c6c90",
+   "label": "地物を追加"
+  },
+  "vector/tb:mDigitizeToolBar|mActionVertexToolActiveLayer": {
+   "size": "M",
+   "tooltip": "選んだレイヤの頂点（折れ点）を動かして、形を直します。",
+   "group": "user:e4b6da1c6c90",
+   "label": "頂点ツール - 現在のレイヤ"
+  },
+  "vector/tb:mDigitizeToolBar|mActionCopyFeatures": {
+   "tooltip": "選択した地物をコピーします。",
+   "group": "user:e4b6da1c6c90",
+   "label": "地物をコピー"
+  },
+  "vector/tb:mDigitizeToolBar|mActionPasteFeatures": {
+   "tooltip": "コピーした地物を貼り付けます。",
+   "group": "user:e4b6da1c6c90",
+   "label": "地物を貼り付け"
+  },
+  "vector/tb:mDigitizeToolBar|mActionCutFeatures": {
+   "tooltip": "選択した地物を切り取ります。",
+   "group": "user:e4b6da1c6c90",
+   "label": "地物を切り取り"
+  },
+  "vector/tb:mDigitizeToolBar|mActionDeleteSelected": {
+   "tooltip": "選択した地物を削除します。",
+   "group": "user:e4b6da1c6c90",
+   "label": "選択した地物を削除"
+  },
+  "vector/tb:mDigitizeToolBar|mActionUndo": {
+   "tooltip": "直前の操作を取り消します。",
+   "group": "user:e4b6da1c6c90",
+   "label": "元に戻す"
+  },
+  "vector/tb:mDigitizeToolBar|mActionRedo": {
+   "tooltip": "取り消した操作をやり直します。",
+   "group": "user:e4b6da1c6c90",
+   "label": "やり直す"
+  },
+  "vector/tb:mDigitizeToolBar|mActionAllEdits": {
+   "tooltip": "編集に関する操作（保存・取り消しなど）をまとめたメニューです。",
+   "group": "user:e4b6da1c6c90",
+   "label": "現在の編集"
+  },
+  "vector/tb:mDigitizeToolBar|mActionDigitizeWithSegment": {
+   "tooltip": "直線で描く／曲線で描く、を切り替えます。",
+   "group": "user:e4b6da1c6c90",
+   "label": "セグメントでデジタイズ"
+  },
+  "vector/tb:mDigitizeToolBar|mActionMultiEditAttributes": {
+   "tooltip": "選択した複数の地物の属性を、まとめて変更します。",
+   "group": "user:e4b6da1c6c90",
+   "label": "選択地物の属性変更"
+  },
+  "user:368a680b8560": {
+   "label": "スナップモードON",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "スナップ（近くの頂点や線に吸い付く機能）のON/OFFです。正確に描くときに便利です。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "EnableSnappingAction",
+   "default_label": "スナップを切り替え"
+  },
+  "project/g:プロジェクト設定|mActionSnappingOptions": {
+   "tooltip": "スナップの対象や距離を設定します。",
+   "group": "user:7532e34d9a00",
+   "label": "スナップオプション"
+  },
+  "user:d2ff143fc8fb": {
+   "label": "トレースモードON",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "既存の線をなぞって、新しい図形を描きます。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "EnableTracingAction",
+   "default_label": "トレースを有効にします"
+  },
+  "user:d9092b841be2": {
+   "label": "トポロジ編集",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "共有する境界を、いっしょに動かして整合を保ちます。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "TopologicalEditingAction",
+   "default_label": "トポロジ編集"
+  },
+  "user:6faa24a49cfc": {
+   "label": "交点でスナップ",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "線どうしの交点にもスナップします。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "IntersectionSnappingAction",
+   "default_label": "交点でスナップ"
+  },
+  "user:85da5829bb84": {
+   "label": "自己スナップ",
+   "size": "S",
+   "show_label": true,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "描いている図形自身の頂点にもスナップします。",
+   "hidden": false,
+   "custom": true,
+   "group": "user:7532e34d9a00",
+   "ref": "SelfSnappingAction",
+   "default_label": "自己スナップ"
+  },
+  "vector/tb:mAdvancedDigitizeToolBar|mEnableAction": {
+   "group": "vector/tb:mShapeDigitizeToolBar",
+   "tooltip": "高度な編集ツール（座標や角度を入力して描くパネル）を使えるようにします。",
+   "label": "高度なデジタイズを有効化"
+  },
+  "styling/g:レイヤスタイル|dock:LayerStyling": {
+   "label": "パネルを開く",
+   "show_label": false,
+   "tooltip": "レイヤの見た目（色・ラベルなど）を、地図を見ながら変えるパネルを開きます。"
+  },
+  "mesh/g:メッシュ計算機|mActionShowMeshCalculator": {
+   "hidden": true,
+   "tooltip": "メッシュのデータを使って計算するツールを開きます。",
+   "label": "メッシュ計算機"
+  },
+  "mesh/tb:mMeshToolBar|widget:メッシュ要素をデジタイズ": {
+   "hidden": true,
+   "tooltip": "メッシュの要素（点・辺・面）を描いて編集します。",
+   "label": "メッシュ要素をデジタイズ"
+  },
+  "mesh/tb:mMeshToolBar|ActionMeshSelectByPolygon": {
+   "hidden": true,
+   "tooltip": "ポリゴンを描いて、メッシュの要素（点・辺・面）を選びます。",
+   "label": "ポリゴンでメッシュを選択"
+  },
+  "mesh/tb:mMeshToolBar|text:Transform Vertices Coordinates": {
+   "hidden": true,
+   "tooltip": "メッシュの頂点の座標を、式を使って一括で変換します。",
+   "label": "Transform Vertices Coordinates"
+  },
+  "mesh/tb:mMeshToolBar|widget:選択されたジオメトリで強制": {
+   "hidden": true,
+   "tooltip": "選んだ図形の形に合わせて、メッシュを強制的に変形します。",
+   "label": "選択されたジオメトリで強制"
+  },
+  "mesh/menu:mMeshMenu|text:面と点を再インデックス化": {
+   "hidden": true,
+   "tooltip": "メッシュの面と頂点の番号を振り直して、データを整えます。",
+   "label": "面と点を再インデックス化"
+  }
+ },
+ "deleted": {
+  "tabs": [
+   "view",
+   "vector",
+   "gps"
+  ],
+  "groups": [
+   "project/g:新規",
+   "home/g:レイヤ",
+   "home/more",
+   "view/g:マップビュー",
+   "view/g:表示",
+   "view/g:全体図",
+   "view/g:プロセシング",
+   "raster/g:ジオリファレンサ",
+   "raster/g:ラスタ計算機",
+   "raster/menu:mRasterMenu",
+   "vector/tb:mDigitizeToolBar",
+   "gps/tb:mGpsToolBar"
+  ],
+  "items": [
+   "home/g:レイヤ|mActionDataSourceManager",
+   "view/g:全体図|dock:Overview",
+   "view/g:全体図|mActionAddToOverview",
+   "view/g:全体図|mActionAddAllToOverview",
+   "view/g:全体図|mActionRemoveAllFromOverview",
+   "view/g:プロセシング|toolboxAction",
+   "vector/g:レイヤ|mActionToggleEditing",
+   "vector/tb:mDigitizeToolBar|mActionSaveLayerEdits",
+   "gps/tb:mGpsToolBar|text:GPCに接続",
+   "gps/tb:mGpsToolBar|text:再センタリング",
+   "gps/tb:mGpsToolBar|widget:GPSデジタイズによる地物は 福岡県 市街地再開発事業 一覧 [CSV] に保存されます",
+   "gps/tb:mGpsToolBar|text:トラック点を追加",
+   "gps/tb:mGpsToolBar|text:ロケーションに点地物を作成",
+   "gps/tb:mGpsToolBar|text:トラックをリセット",
+   "gps/tb:mGpsToolBar|text:情報",
+   "gps/tb:mGpsToolBar|widget:設定"
+  ]
+ },
+ "tab_order": [
+  "project",
+  "home",
+  "raster",
+  "user:383b929391c1",
+  "styling",
+  "plugins",
+  "mesh"
+ ],
+ "quick": [
+  {
+   "ref": "mActionOpenProject",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "保存してあるプロジェクトを開きます。"
+  },
+  {
+   "ref": "mActionSaveProject",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "今の作業内容を、プロジェクトファイルに上書き保存します。"
+  },
+  {
+   "ref": "mActionSaveLayerEdits",
+   "default_label": "レイヤ編集内容を保存",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "編集した内容をレイヤに保存します。"
+  },
+  {
+   "ref": "mActionSelectFeatures",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "地図上でクリックまたはドラッグして、地物を選択します。"
+  },
+  {
+   "ref": "mActionIdentify",
+   "default_label": "",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "地図上の地物をクリックして、その属性（情報）を見ます。"
+  },
+  {
+   "ref": "toolboxAction",
+   "default_label": "ツールボックス",
+   "hidden": false,
+   "show_icon": true,
+   "icon": "",
+   "tooltip": "プロセシングツールボックス（解析ツールの一覧）を開きます。"
+  }
+ ],
+ "right": {
+  "settings": {
+   "icon": "",
+   "tooltip": ""
+  },
+  "menubar": {
+   "icon": "",
+   "tooltip": ""
+  },
+  "toggle": {
+   "icon": "",
+   "tooltip": ""
+  },
+  "menu": {
+   "icon": "",
+   "tooltip": ""
+  }
+ },
+ "options": {
+  "quick_size": "M",
+  "show_on_startup": true,
+  "tooltip_mode": "custom_qgis",
+  "move_box": true,
+  "move_tab": true,
+  "move_group": true,
+  "move_button": true,
+  "fonts": {
+   "tab": {
+    "family": "HG丸ｺﾞｼｯｸM-PRO",
+    "size": 14,
+    "bold": true,
+    "color": ""
+   },
+   "group": {
+    "family": "BIZ UDPゴシック",
+    "size": 12,
+    "bold": true,
+    "color": ""
+   },
+   "button": {
+    "family": "",
+    "size": 0,
+    "bold": false,
+    "color": ""
+   }
+  }
+ }
+}

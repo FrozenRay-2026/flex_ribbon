@@ -1,0 +1,42 @@
+[general]
+name=QGIS FlexRibbon
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Replaces the QGIS menus and toolbars with a customizable tabbed ribbon (tabs, groups, buttons, labels, tooltips, icons, templates). / QGISのメニューとツールバーを、タブ形式のリボンに置き換えます。タブ、グループ、ボタン、ラベル、Tips、アイコン、テンプレートを自由に設定できます。
+version=0.1.3
+author=Rei Ito
+email=katzchen.th@gmail.com
+about=Replaces the menus and toolbars of QGIS with a tabbed ribbon. You can rearrange everything in the settings dialog or directly on the ribbon.
+    - Add, delete, duplicate, rename and reorder tabs, groups and buttons (right-click menus and drag and drop)
+    - Button size (large / medium / small), labels, icons (replaceable) and tooltips
+    - Fonts and colors of tabs, groups and buttons, background colors and tile images, quick access toolbar
+    - Add Processing algorithms and plugin buttons
+    - Save settings as templates, stored on the PC (QGIS profile) or in the project; export and import templates as ZIP
+    - Standard and Simple templates are included, in Japanese and English, with a short description on every button
+    - Undo / redo, Japanese / English switch, Qt6 (QGIS 4) ready (not yet tested on a real QGIS 4)
+    License: MIT License. This plugin uses parts of Ribbon Toolbar 0.5.0 by Eithan Weiss Schonberg (MIT License). See the LICENSE file.
+    Note: according to its author, the original Ribbon Toolbar is an AI-generated proof of concept. Use with care.
+    ----
+    QGISのメニューとツールバーを非表示にし、タブ形式のリボンに置き換えます。リボンの中身は、設定画面でも、リボン上の右クリックやドラッグ＆ドロップでも自由に組み替えられます。
+    ・タブ、グループ、ボタンの追加、削除、複製、名前変更、並べ替え
+    ・ボタンの大きさ（大・中・小）、ラベルの表示、アイコン（画像の差し替え）、ツールチップ（Tips）の設定
+    ・タブ名、グループ名、ボタンのフォントと色、背景色とタイル画像、クイックアクセスの設定
+    ・プロセシングのアルゴリズムや、プラグインのボタンの追加
+    ・設定をテンプレートとして保存。保存先は、PC（QGISプロファイル）か、プロジェクトのどちらかを選べます（プロジェクトごとに切替可）
+    ・テンプレートのZIPでの書き出しと取り込み（取り込む項目を選べます）
+    ・標準版と簡易版のテンプレートを同梱（日本語版・English版を選んで追加でき、各ボタンに名前とやさしい言葉の説明つき）
+    ・元に戻す、やり直す、日本語と英語の切替、Qt6（QGIS 4）に対応（実機での確認は未了）
+    ライセンス：MITライセンス。本プラグインは、Eithan Weiss Schonberg 氏の Ribbon Toolbar 0.5.0（MITライセンス）の一部を利用しています。LICENSE を参照してください。
+    注意：Ribbon Toolbar 0.5.0 の作者によれば、原版はAIで生成された概念実証です。注意して使用してください。
+tracker=https://github.com/FrozenRay-2026/flex_ribbon/issues
+repository=https://github.com/FrozenRay-2026/flex_ribbon
+homepage=https://github.com/FrozenRay-2026/flex_ribbon
+tags=ribbon, toolbar, ui, customize, template, japanese, 日本語
+category=GUI
+icon=icons/icon.svg
+experimental=True
+deprecated=False
+changelog=
+ Version 0.1.0:
+ - 初版
